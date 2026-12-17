@@ -12,7 +12,7 @@ a{color:inherit}
 .fr{border:1.5px solid var(--panel-text);position:relative}
 .dots::before,.dots::after,.dots i::before,.dots i::after{content:"";position:absolute;width:3px;height:3px;background:var(--panel-text);box-shadow:5px 0 var(--panel-text),0 5px var(--panel-text),5px 5px var(--panel-text)}
 .dots::before{left:8px;top:8px}.dots::after{right:13px;top:8px}.dots i::before{left:8px;bottom:13px}.dots i::after{right:13px;bottom:13px}
-.dots{flex:1 1 140px;min-height:84px;max-height:220px}
+.dots{flex:1 1 140px;min-height:84px;max-height:280px}
 #torus{display:block;width:100%;height:100%}
 #panel>*{flex-shrink:0}#panel>.dots{flex-shrink:1}
 #word{margin:4px 0 0;font-family:var(--f-word);font-weight:400;font-size:clamp(30px,2.9vw,46px);line-height:1;letter-spacing:.02em}
