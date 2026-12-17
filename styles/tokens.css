@@ -1,0 +1,24 @@
+/* Studio Daedalus brand tokens. Use nothing else.
+   Open question for Chris: one blue or two. To use Sea everywhere,
+   set --panel: var(--sea). */
+:root{
+  --sea:#1A1FD8;
+  --cobalt:#2A3CC9;
+  --grid:#6F86F2;
+  --grid-fill:#3F5BEA;
+  --paper:#FFFFFF;
+  --ink:#0A0A0F;
+  --bone:#EDEBE3;
+  --panel-text:#F3F4F8;
+  --deep:#0A0B3D;
+  --wax:#F6C343;          /* logo plumb line on dark grounds only */
+  --spark-red:#FF5A3C;    /* star window pixels only */
+  --spark-green:#45E0A8;  /* star window pixels only */
+
+  --panel:var(--cobalt);
+
+  --f-display:"Inter Tight",system-ui,sans-serif;
+  --f-word:Michroma,"Inter Tight",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,monospace;
+  --f-serif:"Instrument Serif",Georgia,serif;
+}
