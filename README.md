@@ -21,3 +21,9 @@ python3 -m http.server 8000
 then open http://localhost:8000.
 
 The previous Next.js "labyrinth" build is kept on the `labyrinth-v2` branch of the private Studio-Daedalus/Daedalus-Website repo.
+
+## Hosting and DNS
+
+- GitHub Pages deploys from `main` at the repo root. The `CNAME` file holds the custom domain; keep it.
+- DNS stays at Squarespace (the registrar behind Google Workspace). Website records: four A records on `@` (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) and a `www` CNAME to `studio-daedalus.github.io`.
+- Never touch the Google MX, SPF and DKIM records, or the `_github-pages-challenge-Studio-Daedalus` TXT record that verifies the domain for the org.
