@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy · Studio Daedalus</title>
-<meta name="description" content="How Studio Daedalus and its apps, including Change Control 62304, handle your data.">
+<meta name="description" content="How Studio Daedalus and its apps, including Change Control 62304 and Toggl Track to Sheets, handle your data.">
 <link rel="canonical" href="https://studiodaedalus.co.uk/privacy/">
 <meta name="theme-color" content="#2A3CC9">
 <meta property="og:title" content="Privacy · Studio Daedalus">
-<meta property="og:description" content="How Studio Daedalus and its apps, including Change Control 62304, handle your data.">
+<meta property="og:description" content="How Studio Daedalus and its apps, including Change Control 62304 and Toggl Track to Sheets, handle your data.">
 <meta property="og:image" content="https://studiodaedalus.co.uk/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -30,8 +30,8 @@
 <main id="main">
 <p class="kicker">Policy</p>
 <h1>Privacy</h1>
-<p class="meta">Last updated 17 December 2026.<br>Studio Daedalus is the trading name of Chris Howden, a sole trader in the United Kingdom.<br>Contact: <a href="mailto:support@studiodaedalus.co.uk">support@studiodaedalus.co.uk</a></p>
-<nav class="toc" aria-label="On this page"><a href="#website">This website</a><a href="#change-control">Change Control 62304</a><a href="#rights">Your rights</a></nav>
+<p class="meta">Last updated 18 December 2026.<br>Studio Daedalus is the trading name of Chris Howden, a sole trader in the United Kingdom.<br>Contact: <a href="mailto:support@studiodaedalus.co.uk">support@studiodaedalus.co.uk</a></p>
+<nav class="toc" aria-label="On this page"><a href="#website">This website</a><a href="#change-control">Change Control 62304</a><a href="#toggl-to-sheets">Toggl Track to Sheets</a><a href="#rights">Your rights</a></nav>
 
 <h2 id="website">This website</h2>
 <p>studiodaedalus.co.uk sets no cookies and runs no analytics, advertising or tracking. Its fonts are served from this site, not from a third party.</p>
@@ -63,8 +63,35 @@
 <li>Traceability matrix pages stay in Confluence until you delete them.</li>
 </ul>
 
+<h2 id="toggl-to-sheets">Toggl Track to Sheets for Google Sheets</h2>
+<p>Toggl Track to Sheets is a Google Sheets add-on built on Google Apps Script. It copies data from your Toggl Track account into the spreadsheet you open it in. It runs inside Google's platform; we run no servers that receive your Toggl data.</p>
+<h3>Google user data the add-on accesses</h3>
+<ul>
+<li><b>The current spreadsheet</b> (<code>spreadsheets.currentonly</code>). The add-on creates and updates the tabs <i>Toggl time entries</i> and <i>Toggl projects</i> in the spreadsheet where you open it, and reads those tabs back so a new sync can merge with rows already there. It cannot open your other files.</li>
+<li><b>Your Google account email address</b> (<code>userinfo.email</code>). Used only to check whether that email has a paid Pro subscription.</li>
+<li><b>Showing its sidebar and menu</b> (<code>script.container.ui</code>).</li>
+<li><b>Connecting to outside services</b> (<code>script.external_request</code>). The add-on calls only Toggl's API (api.track.toggl.com) and our licence check, which also runs on Google Apps Script.</li>
+<li><b>Running on a schedule</b> (<code>script.scriptapp</code>), only when you turn on Pro auto-refresh.</li>
+</ul>
+<h3>How it uses, stores and shares that data</h3>
+<ul>
+<li>Your Toggl API token is stored in your own Google account's add-on storage (Apps Script user properties). It is sent only to Toggl, to fetch your data. Press <b>Disconnect</b> in the sidebar to delete it.</li>
+<li>Sync settings (which tabs to refresh, how often, last sync time) are stored with the spreadsheet (Apps Script document properties).</li>
+<li>Your Toggl data goes straight from Toggl into your spreadsheet. We never see, copy or store it.</li>
+<li>The licence check receives your email address and the add-on's name and answers yes or no. It looks your email up in Stripe and keeps the answer in a cache for up to 10 minutes. It keeps no log of who asked.</li>
+<li>If you buy Pro, Stripe and Link (Stripe's checkout) process the payment as the seller of record under their own privacy policies, and Stripe keeps your customer and subscription record. We can see that record in our Stripe account to give you support.</li>
+<li>We do not sell Google user data, use it for advertising, or share it with anyone except as described here. No person reads your spreadsheet data.</li>
+</ul>
+<p>Toggl Track to Sheets' use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h3>Removing your data</h3>
+<ul>
+<li>Press Disconnect in the sidebar, or uninstall the add-on from <b>Extensions &gt; Add-ons &gt; Manage add-ons</b>. Turning off auto-refresh removes its schedule.</li>
+<li>The synced tabs are ordinary sheets in your spreadsheet; delete them whenever you like.</li>
+<li>To have your Stripe customer record deleted, email <a href="mailto:support@studiodaedalus.co.uk">support@studiodaedalus.co.uk</a> or ask Link support.</li>
+</ul>
+
 <h2 id="rights">Your rights</h2>
-<p>Under UK data protection law you can ask what personal data we hold about you, and ask us to correct or delete it. For the app, the data sits in your own Atlassian site, so your site admin can usually act on it directly. For anything else, email <a href="mailto:support@studiodaedalus.co.uk">support@studiodaedalus.co.uk</a>. If you are unhappy with our answer, you can complain to the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner's Office</a>.</p>
+<p>Under UK data protection law you can ask what personal data we hold about you, and ask us to correct or delete it. For Change Control 62304, the data sits in your own Atlassian site, so your site admin can usually act on it directly. For anything else, email <a href="mailto:support@studiodaedalus.co.uk">support@studiodaedalus.co.uk</a>. If you are unhappy with our answer, you can complain to the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner's Office</a>.</p>
 <p>We will post any change to this policy on this page and update the date at the top.</p>
 
 </main>

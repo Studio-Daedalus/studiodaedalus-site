@@ -36,7 +36,7 @@
 <p>Email <a href="mailto:support@studiodaedalus.co.uk">support@studiodaedalus.co.uk</a> about anything to do with our apps: a question, a bug, a feature idea, or billing. We reply within 2 working days, and usually sooner.</p>
 <p>To help us answer quickly, please include:</p>
 <ul>
-<li>the app's name (for example Change Control 62304) and your Atlassian site address;</li>
+<li>the app's name (for example Change Control 62304 or Toggl Track to Sheets) and, for Atlassian apps, your site address;</li>
 <li>what you did, what you expected, and what happened instead;</li>
 <li>a screenshot of any error message.</li>
 </ul>
@@ -54,6 +54,21 @@
 <p><b>"Monthly AI assessment limit reached."</b> Each site includes 100 AI assessments per calendar month. The count resets on the 1st. Everything else in the app keeps working.</p>
 <p><b>The matrix didn't publish.</b> Check that the Confluence space key in the project settings is correct and that the app is installed on Confluence as well as Jira.</p>
 <p><b>Billing, trials and refunds</b> are handled by Atlassian through the Marketplace. We can help you find the right place.</p>
+
+<h2 id="toggl-to-sheets">Toggl Track to Sheets</h2>
+<h3>Getting started</h3>
+<ol>
+<li>In a Google Sheet, open <b>Extensions &gt; Toggl Track to Sheets &gt; Open</b>.</li>
+<li>In Toggl Track, open <a href="https://track.toggl.com/profile">Profile settings</a> and copy the API token at the bottom of the page. Paste it into the sidebar and press Connect.</li>
+<li>Pick a date range and press <b>Sync now</b> next to Time entries or Projects.</li>
+</ol>
+<p>More detail is on the <a href="../toggl-to-sheets/">Toggl Track to Sheets page</a>.</p>
+<h3>Common questions</h3>
+<p><b>"Your token was rejected."</b> Toggl no longer accepts that token, usually because it was reset. Copy the current one from your Toggl profile, press Disconnect, and connect again.</p>
+<p><b>"The hourly API limit was reached."</b> Free Toggl plans allow about 30 API calls an hour across every app you use. Wait an hour and sync again, or choose a slower auto-refresh.</p>
+<p><b>Older entries are missing.</b> Toggl only lets add-ons read the last 3 months of time entries. Rows you synced before stay in your sheet.</p>
+<p><b>I paid but the sidebar still shows Upgrade.</b> Press <b>I've paid, check again</b>. Pro is matched on email, so the email you paid with must be the same as your Google account's. If they differ, email us and we will fix it.</p>
+<p><b>Cancelling or a refund.</b> Cancel any time from your Link account at <a href="https://link.com">link.com</a>, or email us. Refunds are covered in the <a href="../terms/#toggl-to-sheets">terms</a>.</p>
 
 <h2>Security issues</h2>
 <p>See our <a href="../security/">security page</a> for how to report a vulnerability.</p>
