@@ -8,7 +8,8 @@ Static site for studiodaedalus.co.uk: plain HTML, CSS and JavaScript, no build s
 - `styles/tokens.css` brand tokens; every colour and font comes from here
 - `styles/site.css` homepage styles; `styles/doc.css` policy and support pages
 - `scripts/field.js` homepage canvases; `scripts/column-data.js` star-window point cloud (loaded after first paint)
-- `privacy/`, `terms/`, `security/`, `support/` pages linked from the Atlassian Marketplace listing
+- `privacy/`, `terms/`, `security/`, `support/` pages linked from the Atlassian Marketplace and Google Workspace Marketplace listings
+- `toggl-to-sheets/` app page for the Toggl Track to Sheets Google Sheets add-on (its OAuth homepage); not linked from the homepage, by design
 - `404.html` uses root-relative paths because GitHub Pages serves it at any depth
 - `fonts/` self-hosted Google Fonts (Inter Tight, Michroma, JetBrains Mono, Instrument Serif; SIL Open Font Licence)
 
